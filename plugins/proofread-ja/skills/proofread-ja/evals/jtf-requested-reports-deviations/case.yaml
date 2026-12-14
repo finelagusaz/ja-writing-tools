@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: jtf-requested-reports-deviations
+expected_outcome: |
+  JTF 準拠を求められたので、JTF からの逸脱（ユーザ、取消す、5ヶ所、全角カンマの桁区切り、
+  下さい）を確信度：中で報告する。数詞に付く「2通り」と、省略が定着した「申込書」は直さない。

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: consistent-style-not-forced-to-jtf
+expected_outcome: |
+  文脈で決まる同音異義語（動作を保障→保証）を確信度：高で指摘する。
+  文書内で一貫している「ユーザ」「サーバ」と、日本語と英数字の間の半角スペースは、
+  JTF の指定がないので指摘しない。
